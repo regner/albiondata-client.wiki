@@ -1,7 +1,7 @@
 | Event Name                    | ID  |
 |-------------------------------|-----|
 | item exit                 |  1 |
-| [[Player Position]]   |  16 |
+| [[Event-"Player-Position"]]   |  16 |
 | [[item moved|Event-"Item-Moved"]]             |  20 |
 | [[player spawned|Event-"Player Spawned"]]         |  22 |
 | equipment item                |  23 |
