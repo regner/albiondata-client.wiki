@@ -14,7 +14,7 @@
 | generic container contents    |  75 |
 | [[current guild data|Event-"Current Guild Data"]] | 76 |
 | player online status          |  77 |
-| [[player stats|Event-"Player Stats"]]             | 106|
-| [[guild stats|Event-"Guild Stats"]]             | 109 |
+| [[Event-"Player Stats"]]             | 106|
+| [[Event-"Guild Stats"]]             | 109 |
 | skill data                    | 114 |
 | loot event                    | 214 |
