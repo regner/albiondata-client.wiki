@@ -3,7 +3,7 @@
 | item exit                 |  1 |
 | [[Event-"Player-Position"]]   |  16 |
 | [[Event-"Item-Moved"]]             |  20 |
-| [[player spawned|Event-"Player Spawned"]]         |  22 |
+| [[Event-"Player Spawned"]]         |  22 |
 | equipment item                |  23 |
 | stackable item                |  24 |
 | furniture item                |  25 |
